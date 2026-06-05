@@ -63,6 +63,20 @@ namespace Assignment_OOP_01
 
             #endregion
 
+            #region Part01 Question 4
+
+            // What is a ClassLibrary?
+            // A Class Library is a separate project that contains reusable classes, but has no Main method and cannot run on its own.
+            // It compiles into a .dll file
+
+            //  Why do we use class libraries?
+            // Reusability — write once, use in many projects.
+            // Organization — Separate concerns into different assemblies.
+            // Teamwork — different developers work on different libraries.
+            // Maintenance — fix a bug once, all projects benefit.  
+
+            #endregion
+
         }
     }
 }
