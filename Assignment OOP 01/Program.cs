@@ -28,6 +28,22 @@ namespace Assignment_OOP_01
             // Struct is a value type: copies the actual data, does not support inheritance, and is stored on the Stack.
             #endregion
 
+            #region Part01 Question 2
+
+            //Employee Emp = new Employee("Nasr" , 10000);
+
+            //Emp.Name = "Mohamed";
+            //Emp.Salary = 15000;
+
+            //Console.WriteLine($"Name: {Emp.Name}");
+            //Console.WriteLine($"Salary: {Emp.Salary}");
+
+            // private: The member is only accessible within the class or struct it is defined in. It cannot be accessed from outside the class.
+            // public: The member is accessible from anywhere in the application, both within the same assembly (project) and from other assemblies.
+
+            #endregion
+
+
         }
     }
 }
