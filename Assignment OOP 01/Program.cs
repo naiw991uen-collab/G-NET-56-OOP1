@@ -1,4 +1,8 @@
-﻿using System.Drawing;
+﻿using System.ComponentModel;
+using System.Drawing;
+using System.Text.RegularExpressions;
+using System.Xml.Linq;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace Assignment_OOP_01
 {
@@ -43,6 +47,21 @@ namespace Assignment_OOP_01
 
             #endregion
 
+            #region Part01 Question 3
+            // Step1 Create Class Library
+            // 1-Open Visual Studio and select Create a new project.
+            // 2-for Class Library, select the template that matches your framework and click Next.
+            // 3-Search Name your project(e.g., MyUtilities) and click Create.
+            // 4-Write your reusable code inside the automatically generated class file(or create a new one).
+            // 5-Build the project(Press Ctrl + Shift + B). This generates a.dll file in the project's folder.
+
+            // Step2 Use Class Library
+            // Right-click your Solution -> Add -> New Project -> Choose Console App, name it, and click Create.
+            // In your Console App project, right - click on Dependencies(or References) and select Add Project Reference. 
+            // Check your library, click OK, and add the "using" directive at the top of your code
+
+
+            #endregion
 
         }
     }
