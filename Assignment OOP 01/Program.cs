@@ -1,4 +1,5 @@
-﻿using System.ComponentModel;
+﻿using Assignment_OOP_01.Cinema;
+using System.ComponentModel;
 using System.Drawing;
 using System.Text.RegularExpressions;
 using System.Xml.Linq;
@@ -76,6 +77,132 @@ namespace Assignment_OOP_01
             // Maintenance — fix a bug once, all projects benefit.  
 
             #endregion
+
+
+            #region Part02
+            //// validation of movieName
+            //string movieName;
+            //bool IsMovieValid = false;
+
+            //do
+            //{
+            //    Console.Write("Enter Movie Name: ");
+            //    movieName = Console.ReadLine();
+            //    IsMovieValid = !string.IsNullOrWhiteSpace(movieName);
+
+            //    if (!IsMovieValid)
+            //    {
+            //        Console.WriteLine("Invalid Name! Movie Name can not be empty");
+            //    }
+            //} while (!IsMovieValid);
+
+            //// validation of ticketType
+
+            //int ticketType;
+            //bool IsTypeValid = false;
+
+            //do
+            //{
+            //    Console.Write("Enter Ticket Type(0 = Standard, 1 = VIP, 2 = IMAX): ");
+            //    string input = Console.ReadLine();
+            //    IsTypeValid = int.TryParse(input, out ticketType) && ticketType >= 0 && ticketType <= 2;
+            //    if (!IsTypeValid)
+            //    {
+            //        Console.WriteLine("Invalid choise! Please enter 0 or 1 or 2 only.");
+            //    }
+            //} while (!IsTypeValid);
+            //TicketType type = (TicketType)ticketType;
+
+            //// validation of Seat Row
+
+            //char row = ' ';
+            //bool IsRowValid = false;
+
+            //do
+            //{
+            //    Console.Write("Enter Seat Row(A, B, C....): ");
+            //    string input = Console.ReadLine();
+            //    IsRowValid = !string.IsNullOrEmpty(input) && char.IsLetter(input[0]);
+            //    if (!IsRowValid)
+            //    {
+            //        Console.WriteLine("Invalid Row! Please enter a single letter");
+            //    }
+            //    else
+            //    {
+            //        row = char.ToUpper(input[0]);
+            //    }
+            //} while (!IsRowValid);
+
+            //// validation of Seat Number
+            //int seatNumber;
+            //bool IsSeatNumberValid = false;
+            //do
+            //{
+            //    Console.Write("Enter Seat Number: ");
+            //    string input = Console.ReadLine();
+            //    IsSeatNumberValid = int.TryParse(input, out seatNumber) && seatNumber > 0;
+            //    if (!IsSeatNumberValid)
+            //    {
+            //        Console.WriteLine("Invalid Number! Please enter a positive number.");
+            //    }
+            //} while (!IsSeatNumberValid);
+
+            //// validation of Price
+            //double price;
+            //bool IsPriceValid = false;
+            //do
+            //{
+            //    Console.Write("Enter Price: ");
+            //    string input = Console.ReadLine();
+            //    IsPriceValid = double.TryParse(input, out price) && price > 0;
+            //    if (!IsPriceValid)
+            //    {
+            //        Console.WriteLine("Invalid Number! Please enter a positive number.");
+            //    }
+            //} while (!IsPriceValid);
+
+            //// valid of Discount Amount
+            //double discountAmount;
+            //bool IsDiscountAmountValid = false;
+            //do
+            //{
+            //    Console.Write("Enter Discount Amount: ");
+            //    string input = Console.ReadLine();
+            //    IsDiscountAmountValid = double.TryParse(input, out discountAmount) && discountAmount >= 0 && discountAmount < price;
+            //    if (!IsDiscountAmountValid)
+            //    {
+            //        Console.WriteLine("Invalid Number! Please enter a positive number.");
+            //    }
+            //} while (!IsDiscountAmountValid);
+
+            //Console.WriteLine();
+
+            //// Starting with the principles and printing.
+
+            //Seat seat = new Seat(row, seatNumber);
+            //Ticket ticket = new Ticket(movieName, type, seat, price);
+
+            //double taxRate = 14.0;
+
+            //Console.WriteLine("=============== Ticket Info ===============");
+            //ticket.PrintTicket();
+            //Console.WriteLine($"Total ({taxRate}% tax) : {ticket.CalcTotal(taxRate):F2}");
+
+            //Console.WriteLine();
+
+            //double DiscountBefore = discountAmount;
+            //ticket.ApplyDiscount(ref discountAmount);
+            //double discountAfter = discountAmount;
+
+            //Console.WriteLine("=============== After Descount ===============");
+            //Console.WriteLine($"Discount Before: {DiscountBefore:F2}");
+            //Console.WriteLine($"Discount After: {discountAfter:F2}");
+            //ticket.PrintTicket();
+            //Console.WriteLine($"Total ({taxRate}% tax) : {ticket.CalcTotal(taxRate):F2}");
+
+
+            #endregion
+
 
         }
     }
